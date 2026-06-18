@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Rakesh Kumar & Sravani - Wedding Celebration</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Allura&family=Gurajada&family=Mallanna&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Global Overlay for fade effect -->
+    <div id="global-overlay"></div>
+
+    <!-- Opening Scroll Animation -->
+    <div id="opening-layer">
+        <div id="story-layer"></div>
+        
+        <div class="scroll-container">
+            <!-- Top Roller -->
+            <div class="scroll-roller top"></div>
+            
+            <!-- Tassels -->
+            <div class="tassel-string left"></div>
+            <div class="tassel-string right"></div>
+            
+            <!-- Parchment Content -->
+            <div class="scroll-parchment">
+                <div class="scroll-content">
+                    <img src="logo.png" alt="Wedding Logo" class="custom-logo">
+                    <h2 class="names-banner">Rakesh Kumar & Sravani</h2>
+                    <span style="font-family: 'Gurajada', serif; font-size: 2.2rem;">రాకేష్ కుమార్ & శ్రావణి</span>
+                </div>
+            </div>
+            
+            <!-- Bottom Roller -->
+            <div class="scroll-roller bottom"></div>
+            
+            <!-- Ganesh Seal -->
+            <div class="scroll-seal">
+                <img src="ganesh_seal.png" alt="Ganesh Seal" class="seal-image">
+            </div>
+        </div>
+        
+        <div class="tap-hint">
+            <p>✨ Tap to Open ✨</p>
+            <span>Click Anywhere</span>
+        </div>
+    </div>
+
+    <!-- Flower Petal Rain -->
+    <div id="rain-container"></div>
+
+    <!-- Hanging Decorations -->
+    <div class="hanging-decor">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u1">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u2">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u3">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u4">
+    </div>
+
+    <!-- Music Player -->
+    <div id="music-player" class="music-player">
+        <button id="music-toggle" class="music-toggle" aria-label="Toggle Music">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="background-music" loop>
+            <source src="bgsong.mpeg" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Hero Card -->
+        <div class="hero-card muggu-corners">
+            <!-- Sacred Corner Symbols -->
+            <div class="corner-symbol top-left">
+                <span class="symbol-om">ఓం</span>
+            </div>
+            <div class="corner-symbol top-right">
+                <span class="symbol-swastika">卍</span>
+            </div>
+            <p class="subhalekha">We Joyfully Invite You To</p>
+            <h1 class="couple-names">Rakesh Kumar & Sravani</h1>
+            <p class="telugu-names" style="font-family: 'Gurajada', serif; font-size: 2.5rem; margin-top: 5px;">రాకేష్ కుమార్ & శ్రావణి</p>
+            <div class="wedding-text">Wedding</div>
+
+            <div class="date-divider">JUNE <span class="date-08">24</span>, 2026</div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Nellore</p>
+            <!-- <a href="https://www.google.com/maps/search/Rajahmundry+Jaggampeta" target="_blank" class="location-link" title="Click to view on Google Maps">
+               
+            </a> -->
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-grid">
+                <div class="cd-box">
+                    <span class="cd-num" id="days">00</span>
+                    <span class="cd-label">Days</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="hours">00</span>
+                    <span class="cd-label">Hours</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="minutes">00</span>
+                    <span class="cd-label">Minutes</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="seconds">00</span>
+                    <span class="cd-label">Seconds</span>
+                </div>
+            </div>
+
+            <!-- Family Section -->
+            <div class="family-grid">
+                <div class="family-group">
+                    <p class="side-tag">The Groom</p>
+                    <div class="family-photo-container">
+                        <img src="rakesh.jpeg" alt="Rakesh Kumar" class="family-photo">
+                    </div>
+                    <div class="family-header" style="text-align: center;">
+                       <span class="te1" style="font-size: 2.2rem; display:block; line-height: 1.2;">Rakesh Kumar</span>
+                       <span style="font-size: 0.95rem; font-weight: bold; color: var(--gold-dark); display:block; margin-bottom: 8px; margin-top: 5px;">B.Tech., Software Engineer</span>
+                        <span class="te" style="font-size: 2rem; font-family: 'Gurajada', serif; display:block; margin-bottom: 0px; line-height: 1.2;">చి।। రాకేష్ కుమార్</span>
+                        <span class="te" style="font-size: 0.9rem; display:block; margin-top: 0;">B.Tech., Software Engineer</span>
+                    </div>
+                    <div class="names-list" style="margin-top: 20px; text-align: center;">
+                        <p style="margin: 0; font-size: 0.9rem; font-weight: normal; color: var(--card-text);">Son of</p>
+                        <p style="margin: 5px 0 0 0; font-size: 1.05rem; font-weight: 600; color: var(--maroon);">Sri Thummala Ramu & Smt. Padmavathi</p>
+                        <p style="margin-top: 8px; font-size: 0.85rem; line-height: 1.5; font-weight: normal; color: var(--brown-dark);">Damaramadugu Village,<br>Buchireddypalem Mandal,<br>Nellore District.</p>
+                    </div>
+                </div>
+                
+                <div class="family-group">
+                    <p class="side-tag">The Bride</p>
+                    <div class="family-photo-container">
+                        <img src="sravani.jpeg" alt="Sravani" class="family-photo">
+                    </div>
+                    <div class="family-header" style="text-align: center;">
+                        <span class="te1" style="font-size: 2.2rem; display:block; line-height: 1.2;">Sravani</span>
+                        <span style="font-size: 0.95rem; font-weight: bold; color: var(--gold-dark); display:block; margin-bottom: 8px; margin-top: 5px;">B.Tech., Software Engineer</span>
+                        <span class="te" style="font-size: 2rem; font-family: 'Gurajada', serif; display:block; margin-bottom: 0px; line-height: 1.2;">చి।। ల।। సౌ।। శ్రావణి</span>
+                        <span class="te" style="font-size: 0.9rem; display:block; margin-top: 0;">B.Tech., Software Engineer</span>
+                    </div>
+                    <div class="names-list" style="margin-top: 20px; text-align: center;">
+                        <p style="margin: 0; font-size: 0.9rem; font-weight: normal; color: var(--card-text);">Daughter of</p>
+                        <p style="margin: 5px 0 0 0; font-size: 1.05rem; font-weight: 600; color: var(--maroon);">Sri Podili Brahma Naidu & Smt. Nageswari</p>
+                        <p style="margin-top: 8px; font-size: 0.85rem; line-height: 1.5; font-weight: normal; color: var(--brown-dark);">Maruthi Nagar,<br>Ongole Town.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invitation Message -->
+        <div class="invite-msg">
+            <p>With the blessings of our families,</p>
+            <p>We cordially invite and request the honor of your presence as we begin our journey together</p>
+            <p class="msg-highlight">in love, laughter, and happily ever after.</p>
+        </div>
+        <!-- Wedding Schedule -->
+        
+        <!-- Sumuhurtham Section -->
+        <div class="date-card sumuhurtham-card fade-in" style="margin: 30px auto; width: 95%; max-width: 600px; border: 2px solid var(--maroon); border-radius:12px; background-image: linear-gradient(rgba(255, 250, 240, 0.9), rgba(255, 250, 240, 0.9)), url('card_bg_ty.png'); background-size: cover; padding: 20px;">
+            <h2 class="schedule-title" style="margin-top:0; color:var(--maroon); font-family: var(--display-font); font-weight: 700; letter-spacing: 2px;">SUMUHURTHAM</h2>
+            <p class="schedule-sub">వివాహము</p>
+            <div class="event-item" style="text-align:center; margin-top: 20px;">
+                <p class="ev-detail" style="font-size: 1.2rem; color: var(--maroon); font-weight: bold;"><i class="fas fa-calendar-check" style="margin-right:8px;"></i>Wednesday, 24 June 2026</p>
+                <p class="ev-detail" style="margin-top: 10px; font-size: 1.1rem;"><i class="far fa-clock" style="margin-right:8px;"></i> 6:40 AM – 8:30 AM</p>
+                <p class="ev-detail" style="margin-top: 8px; color: var(--gold-dark);"><strong>Pushkarakalam:</strong> 7:05 AM – 7:10 AM</p>
+                <p class="ev-detail" style="margin-top: 8px;"><strong>Nakshatram:</strong> Chitta Nakshatram</p>
+                <p class="ev-detail" style="margin-top: 8px;"><strong>Lagnam:</strong> Midhuna Lagnam</p>
+                
+                <div style="margin-top: 25px; padding: 15px; border-top: 1px dashed var(--gold); border-bottom: 1px dashed var(--gold); background:rgba(218,165,32,0.05);">
+                    <p style="font-family: 'Mallanna', sans-serif; color: var(--brown-wood); font-size: 1.2rem; line-height: 1.8; font-weight:600;">
+                        స్వస్తిశ్రీ చాంద్రమానేన శ్రీ పరాభవ నామ సంవత్సర నిజ జ్యేష్ఠమాస శుద్ధ దశమి<br><br>
+                        తేది 24-06-2026 బుధవారము ఉదయం గం।। 6:40 నుండి 8:30 ని।।ల లోగా<br>
+                        (పుష్కరకాలం : ఉదయం గం।। 7:05 నుండి 7:10 ని।।ల లోగా)<br><br>
+                        చిత్తా నక్షత్రయుక్త మిథునలగ్న పుష్కరాంశము నందు జరుగును.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wedding Schedule -->
+        <h2 class="schedule-title">Event Timeline</h2>
+        <p class="schedule-sub">వేడుకలు</p>
+
+        <div class="events-wrapper">
+            <!-- Gandhapu Nalugu -->
+            <div class="date-card card-1">
+                <div class="date-header">
+                    <i class="fas fa-calendar-alt" style="margin-right: 10px;"></i>
+                    June 22, 2026 - Monday
+                </div>
+                <div class="event-item">
+                    <h3 class="ev-title">Gandhapu Nalugu</h3>
+                    <p class="ev-telugu">గంధపు నలుగు</p>
+                    <p class="ev-detail"><i class="far fa-clock"></i> 6:00 PM</p>
+                    <p class="ev-detail" style="margin-top:5px; color:var(--maroon); font-weight:bold;"><i class="fas fa-utensils"></i> Dinner: 8:00 PM</p>
+                    <div class="location-row">
+                        <p class="ev-detail"><i class="fas fa-map-marker-alt"></i> Our Residence, Damaramadugu Village</p>
+                        <div class="map-icon-wrapper">
+                            <span class="map-icon" onclick="toggleMap(this)">
+                                <i class="fas fa-map"></i>
+                            </span>
+                            <span class="tap-me-text">(tap me)</span>
+                        </div>
+                    </div>
+                    <div class="map-embed">
+                        <iframe src="https://maps.google.com/maps?q=14.5043881,79.931815&t=&z=15&ie=UTF8&iwloc=&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a href="https://maps.app.goo.gl/HryA3eMmJBbtnhGw7?g_st=aw" target="_blank" class="open-maps-btn">
+                            <i class="fas fa-external-link-alt"></i> Click to View on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wedding Ceremony -->
+            <div class="date-card card-2 wedding">
+                <div class="date-header">
+                    <i class="fas fa-calendar-alt" style="margin-right: 10px;"></i>
+                    June 24, 2026 - Wednesday
+                </div>
+                <div class="event-item">
+                    <h3 class="ev-title">Wedding Ceremony</h3>
+                    <p class="ev-telugu">వివాహము</p>
+                    <p class="ev-detail"><i class="far fa-clock"></i> 6:40 AM - 8:30 AM</p>
+                    <p class="ev-detail" style="margin-top:5px; color:var(--maroon); font-weight:bold;"><i class="fas fa-coffee"></i> Breakfast: 8:00 AM</p>
+                    <p class="ev-detail" style="margin-top:5px; color:var(--gold-dark);"><strong>Pushkarakalam:</strong> 7:05 AM - 7:10 AM</p>
+                    <div class="location-row">
+                        <p class="ev-detail"><i class="fas fa-map-marker-alt"></i> DGP Kalyana Mandapam, Nellore</p>
+                        <div class="map-icon-wrapper">
+                            <span class="map-icon" onclick="toggleMap(this)">
+                                <i class="fas fa-map"></i>
+                            </span>
+                            <span class="tap-me-text">(tap me)</span>
+                        </div>
+                    </div>
+                    <div class="map-embed">
+                        <iframe src="https://maps.google.com/maps?q=D.G.P+Kalyana+Mandapam,+Nellore&t=&z=15&ie=UTF8&iwloc=&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a href="https://maps.app.goo.gl/mkf1LhhSbu46JeBCA?g_st=aw" target="_blank" class="open-maps-btn">
+                            <i class="fas fa-external-link-alt"></i> Click to View on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+                    </div>
+
+        <!-- Thank You Card -->
+        <div class="thankyou-card muggu-corners">
+            <div style="font-size: 3rem; margin-bottom: 10px;">🙏</div>
+            <h2 class="couple-names-small">Thank You</h2>
+            <p class="telugu-names" style="font-size: 1.5rem; margin-top: 10px;">ధన్యవాదాలు</p>
+            
+            <p style="margin-top: 25px; font-size: 1.1rem; line-height: 1.8;">
+                Your presence is the greatest gift we could ask for.<br>
+                Thank you for being part of our special day and<br>
+                for the love, laughter, and blessings you bring into our lives.
+            </p>
+            
+            <p style="margin-top: 20px; font-size: 1rem; color: var(--gold-dark); font-weight: 600;">
+                As we begin this new chapter together,<br>
+                we carry your warmth and wishes in our hearts.
+            </p>
+            
+            <div style="margin-top: 25px; padding: 15px; background: rgba(218, 165, 32, 0.1); border-radius: 10px; border-left: 3px solid var(--gold);">
+                <p style="font-style: italic; color: var(--maroon); font-size: 0.95rem;">
+                    "Two souls, one heart, blessed by the love of family and friends"
+                </p>
+            </div>
+            
+            <p style="margin-top: 25px; font-style: italic; font-size: 1.05rem;">Forever grateful,</p>
+            <p style="font-family: 'Pinyon Script', cursive; font-size: 2.5rem; color: var(--maroon); margin-top: 10px;">Rakesh Kumar & Sravani</p>
+            <p style="font-family: 'Gurajada', serif; font-size: 2.2rem; color: var(--gold-dark); margin-top: 0px;">రాకేష్ కుమార్ & శ్రావణి</p>
+            
+            <div style="margin-top: 20px; font-size: 2rem;">💕✨🌸</div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="website-footer">
+            <div class="footer-content">
+                <p class="footer-single-line">
+                    💖 With Best Wishes from Family & Friends
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Animation Stage -->
+    <div id="animation-stage">
+        <!-- Elephants Scene -->
+        <div class="scene scene-elephants active">
+            <img src="elephant.gif" alt="Elephant" class="elephant left e1">
+            <img src="elephant.gif" alt="Elephant" class="elephant left e2">
+            <img src="elephant.gif" alt="Elephant" class="elephant right e1">
+            <img src="elephant.gif" alt="Elephant" class="elephant right e2">
+        </div>
+        
+        <!-- Couple Entry Scene -->
+        <div class="scene scene-entry">
+            <img src="bride_entry.png" alt="Bride" class="person left">
+            <img src="groom_entry.png" alt="Groom" class="person right">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
